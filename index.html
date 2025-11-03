@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEI HENG</title>
+    <!-- Google Fonts para un estilo Pokémon-inspired -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <!-- Enlaza el CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="main-container">
+        <h1>Colección Pokémon</h1>
+        <p>Descubre esta tarjeta de Pikachu con diseño moderno</p>
+        
+        <article class="card">
+            <!-- Encabezado con imagen de fondo (tipo de Pokémon, ej. eléctrico) -->
+            <img class="card__header" src="header-bg1.png" alt="Fondo de tipo Eléctrico">
+            
+            <!-- Cuerpo principal -->
+            <div class="card__body">
+                <img class="card__body-img" src="lei heng.png" alt="Pikachu">
+                <h1 class="card__body-title">lei heng</h1>
+                <p class="card__body-description">Lei Heng (뇌횡, noe-heong) is a Capo IIII of the Thumb, ranked directly beneath the Sottocapo, who knew Ryōshū in the past by the name "Yoshihide". He is an antagonist introduced in Canto VIII: The Surrendered Witnessing.</p>
+                <span class="card__body-type">tremor-burn</span>
+            </div>
+            
+            <!-- Pie con estadísticas -->
+            <div class="card__footer">
+                <div class="stat">
+                    <span class="stat__label">HP</span>
+                    <div class="stat__controls">
+                        <button class="stat__button stat__button--minus" data-stat="hp">-</button>
+                        <span class="stat__value" id="hp-value">4239</span>
+                        <button class="stat__button stat__button--plus" data-stat="hp">+</button>
+                    </div>
+                </div>
+                <div class="stat">
+                    <span class="stat__label">ATK</span>
+                    <div class="stat__controls">
+                        <button class="stat__button stat__button--minus" data-stat="atk">-</button>
+                        <span class="stat__value" id="atk-value">89 (83+6)</span>
+                        <button class="stat__button stat__button--plus" data-stat="atk">+</button>
+                    </div>
+                </div>
+                <div class="stat">
+                    <span class="stat__label">DEF</span>
+                    <div class="stat__controls">
+                        <button class="stat__button stat__button--minus" data-stat="def">-</button>
+                        <span class="stat__value" id="def-value">83</span>
+                        <button class="stat__button stat__button--plus" data-stat="def">+</button>
+                    </div>
+                </div>
+                <div class="stat">
+                    <span class="stat__label">SPD</span>
+                    <div class="stat__controls">
+                        <button class="stat__button stat__button--minus" data-stat="spd">-</button>
+                        <span class="stat__value" id="spd-value">2~4</span>
+                        <button class="stat__button stat__button--plus" data-stat="spd">+</button>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </main>
+    <!-- Enlaza el JavaScript -->
+    <script src="main.js"></script>
+</body>
+</html>
